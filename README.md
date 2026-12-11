@@ -15,5 +15,5 @@
 
 ## 贡献者
 
-[oyterurtw]：https://github.com/oyterurtw
-[Cyx0523]：https://github.com/Cyx0523
+- [oyterurtw]：https://github.com/oyterurtw
+- [Cyx0523]：https://github.com/Cyx0523
