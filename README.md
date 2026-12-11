@@ -11,7 +11,7 @@
 - 数据集地址：https://github.com/NetManAIOps/OmniAnomaly/tree/master/ServerMachineDataset
 - 原始论文：https://doi.org/10.1145/3292500.3330672
 
-该数据集由 Ya Su 等人提出，相关权利归原作者所有。本项目仅使用该数据集进行实验评估，与数据集作者无隶属关系。
+该数据集由 Ya Su 等人提出，相关权利归原作者所有。本项目仅使用该数据集进行实验评估，与数据集作者无隶属关系。特此说明。
 
 ## 贡献者
 
