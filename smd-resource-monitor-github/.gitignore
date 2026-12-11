@@ -1,0 +1,22 @@
+# Local environment and generated data
+.venv/
+__pycache__/
+*.py[cod]
+runtime/
+*.jsonl
+*.db
+*.db-*
+*.log
+*.npz
+*.csv
+*.pt
+*.pth
+*.ckpt
+!artifacts/multi_machine_v1/fold_05/model.pt
+*.classroom.lock
+.vscode/
+.idea/
+datasets/SMD/train/
+datasets/SMD/test/
+datasets/SMD/test_label/
+datasets/SMD/interpretation_label/

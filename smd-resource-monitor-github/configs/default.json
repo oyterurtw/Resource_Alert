@@ -1,0 +1,23 @@
+{
+  "data_root": "datasets/SMD",
+  "cv_folds": 7,
+  "val_machine_count": 4,
+  "machine_split_seed": 42,
+  "window": 30,
+  "bucket_seconds": 60,
+  "horizons": [10, 30, 50],
+  "train_stride": 5,
+  "eval_stride": 1,
+  "batch_size": 256,
+  "epochs": 30,
+  "patience": 8,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "clip_grad_norm": 1.0,
+  "dropout": 0.2,
+  "max_pos_weight": 20.0,
+  "num_workers": 0,
+  "seed": 42,
+  "device": "auto",
+  "output_dir": "artifacts/multi_machine_cv"
+}
